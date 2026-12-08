@@ -34,7 +34,7 @@ Event management and booking with JWT authentication, **passkey (WebAuthn) login
 ## 🛠️ Tech stack
 
 **Backend:** Python (Django REST, FastAPI) · Java (Spring Boot, Spring Cloud) · PHP (Symfony)<br>
-**AI / LLM:** RAG pipelines · ChromaDB · sentence-transformers · LLM APIs (Groq, OpenAI-compatible) · LightGBM<br>
+**AI / LLM:** RAG pipelines · ChromaDB · sentence-transformers · LLM APIs (Groq, OpenAI-compatible)<br>
 **Data & messaging:** PostgreSQL · Redis · Celery · RabbitMQ<br>
 **Frontend:** React · TypeScript · Tailwind CSS<br>
 **Tooling:** Docker · Git · pytest
